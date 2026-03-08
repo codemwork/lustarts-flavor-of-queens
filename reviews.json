@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Brandon",
+    "rating": 5,
+    "comment": "Las alitas adobadas llegaron calientitas y con buen sabor. Repetire."
+  },
+  {
+    "name": "Paulina",
+    "rating": 4,
+    "comment": "El paquete Guste es perfecto para una comida rapida y rendidora."
+  },
+  {
+    "name": "Diego",
+    "rating": 5,
+    "comment": "Boneless con papas top. Me gusta que puedas pedir sin picante."
+  },
+  {
+    "name": "Ana",
+    "rating": 5,
+    "comment": "Entrega rapida y el hot dog especial muy bien servido."
+  }
+]

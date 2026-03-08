@@ -1,0 +1,475 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Lustars Flavor of Queens</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="hero">
+        <div class="hero__content">
+          <p class="eyebrow">Servicio unicamente a domicilio</p>
+          <h1>Lustars Flavor of Queens</h1>
+          <p class="subhead">
+            Menu a domicilio. Todo en moneda nacional (MXN). Ordena y envia tu pedido por WhatsApp.
+          </p>
+          <div class="hero__cta">
+            <span class="badge">Telefono</span>
+            <span class="phone">+52 1 55 8517 8016</span>
+          </div>
+        </div>
+        <div class="hero__offer">
+          <div class="offer-card">
+            <p class="offer-title">Paquete Guste</p>
+            <p class="offer-desc">
+              1 hamburguesa clasica + 1 papas + 1 refresco
+            </p>
+            <p class="offer-price">$110</p>
+          </div>
+        </div>
+      </header>
+
+      <nav class="tabs" role="tablist" aria-label="Navegacion principal">
+        <button class="tab-btn is-active" type="button" role="tab" aria-selected="true" data-tab="menuTab">
+          Menu
+        </button>
+        <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab="reviewsTab">
+          Resenas
+        </button>
+      </nav>
+
+      <div class="tab-content is-active" id="menuTab" role="tabpanel">
+        <main>
+        <section class="menu-grid" id="menu">
+          <article class="menu-section">
+            <h2>Hamburguesas</h2>
+            <div class="menu-item" data-name="Clasica Supreme" data-price="130">
+              <div>
+                <h3>Clasica Supreme</h3>
+                <p>
+                  Carne de res (200 gramos), lechuga, jitomate, cebolla, chile,
+                  mostaza, catsup y queso amarillo.
+                </p>
+              </div>
+              <div class="menu-item__actions">
+                <span class="price">$130</span>
+                <button class="add-btn" type="button">Agregar</button>
+              </div>
+            </div>
+            <div class="menu-item" data-name="Hawaiana Supreme" data-price="165">
+              <div>
+                <h3>Hawaiana Supreme</h3>
+                <p>
+                  Carne de res (200 gramos), mostaza, catsup, jamon de pavo, pina,
+                  queso amarillo, tocino y cebolla caramelizada.
+                </p>
+              </div>
+              <div class="menu-item__actions">
+                <span class="price">$165</span>
+                <button class="add-btn" type="button">Agregar</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-section">
+            <h2>Hot Dogs</h2>
+            <p class="section-note">Con tocino +$10</p>
+            <div class="menu-item" data-name="Hot dog sencillo" data-price="30" data-allow-bacon="true">
+              <div>
+                <h3>Sencillo</h3>
+                <p>
+                  Salchicha de pavo con mostaza, catsup, jitomate, chile y cebolla.
+                </p>
+              </div>
+              <div class="menu-item__actions">
+                <label class="addon">
+                  <input type="checkbox" class="bacon-option" />
+                  <span>Tocino +$10</span>
+                </label>
+                <span class="price">$30</span>
+                <button class="add-btn" type="button">Agregar</button>
+              </div>
+            </div>
+            <div class="menu-item" data-name="Hot dog especial" data-price="40" data-allow-bacon="true">
+              <div>
+                <h3>Especial</h3>
+                <p>
+                  Salchicha de pavo con cebolla caramelizada, papas ruffles o
+                  Doritos nacho triturados, mostaza, catsup, lechuga, cebolla y
+                  jitomate.
+                </p>
+              </div>
+              <div class="menu-item__actions">
+                <label class="addon">
+                  <input type="checkbox" class="bacon-option" />
+                  <span>Tocino +$10</span>
+                </label>
+                <span class="price">$40</span>
+                <button class="add-btn" type="button">Agregar</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-section">
+            <h2>Alitas</h2>
+            <div class="menu-item" data-name="Alitas naturales" data-price="110" data-allow-sauce="true">
+              <div>
+                <h3>Alitas naturales</h3>
+                <p>
+                  5 piezas de alitas y un aderezo a elegir. Con zanahoria, pepino
+                  y lechuga.
+                </p>
+              </div>
+              <div class="menu-item__actions">
+                <select class="sauce-select" aria-label="Aderezo">
+                  <option value="">Aderezo</option>
+                  <option>BBQ</option>
+                  <option>BBQ-Chipotle</option>
+                  <option>Mango-Habanero</option>
+                  <option>Piquin-Limon</option>
+                  <option>Tamarindo-Chipotle</option>
+                  <option>Valentina</option>
+                  <option>Bufalo</option>
+                  <option>Maggi</option>
+                  <option>Ranch</option>
+                </select>
+                <span class="price">$110</span>
+                <button class="add-btn" type="button">Agregar</button>
+              </div>
+            </div>
+            <div class="menu-item" data-name="Alitas adobadas" data-price="135" data-allow-sauce="true">
+              <div>
+                <h3>Alitas adobadas</h3>
+                <p>
+                  5 piezas de alitas picositas y un aderezo a elegir. Con lechuga,
+                  zanahoria y pepino.
+                </p>
+              </div>
+              <div class="menu-item__actions">
+                <select class="sauce-select" aria-label="Aderezo">
+                  <option value="">Aderezo</option>
+                  <option>BBQ</option>
+                  <option>BBQ-Chipotle</option>
+                  <option>Mango-Habanero</option>
+                  <option>Piquin-Limon</option>
+                  <option>Tamarindo-Chipotle</option>
+                  <option>Valentina</option>
+                  <option>Bufalo</option>
+                  <option>Maggi</option>
+                  <option>Ranch</option>
+                </select>
+                <span class="price">$135</span>
+                <button class="add-btn" type="button">Agregar</button>
+              </div>
+            </div>
+            <p class="section-note">Aderezo extra +$10</p>
+          </article>
+
+          <article class="menu-section">
+            <h2>Bebidas</h2>
+            <div class="menu-item" data-name="Refresco en lata" data-price="20">
+              <div>
+                <h3>Refresco en lata</h3>
+                <p>Pregunta por disponibilidad de sabores.</p>
+              </div>
+              <div class="menu-item__actions">
+                <span class="price">$20</span>
+                <button class="add-btn" type="button">Agregar</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-section">
+            <h2>Extras</h2>
+            <div class="menu-item" data-name="Salchipulpos con papas" data-price="50">
+              <div>
+                <h3>Salchipulpos con papas</h3>
+                <p>
+                  Salchicha de pavo con papas a la francesa (110 gramos), queso y
+                  catsup.
+                </p>
+              </div>
+              <div class="menu-item__actions">
+                <span class="price">$50</span>
+                <button class="add-btn" type="button">Agregar</button>
+              </div>
+            </div>
+            <div class="menu-item" data-name="Papas gajo" data-price="70">
+              <div>
+                <h3>Papas gajo</h3>
+                <p>200 gramos con queso y catsup.</p>
+              </div>
+              <div class="menu-item__actions">
+                <span class="price">$70</span>
+                <button class="add-btn" type="button">Agregar</button>
+              </div>
+            </div>
+            <div class="menu-item" data-name="Papas a la francesa" data-price="60">
+              <div>
+                <h3>Papas a la francesa</h3>
+                <p>200 gramos con queso amarillo y catsup.</p>
+              </div>
+              <div class="menu-item__actions">
+                <span class="price">$60</span>
+                <button class="add-btn" type="button">Agregar</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-section">
+            <h2>Combos</h2>
+            <div class="menu-item" data-name="Hot dogs clasicos (3)" data-price="80">
+              <div>
+                <h3>Hot dogs clasicos</h3>
+                <p>
+                  Tres hot dogs con jitomate, cebolla, chile, mostaza y catsup.
+                </p>
+              </div>
+              <div class="menu-item__actions">
+                <span class="price">$80</span>
+                <button class="add-btn" type="button">Agregar</button>
+              </div>
+            </div>
+            <div class="menu-item" data-name="Hot dogs especiales (3)" data-price="90">
+              <div>
+                <h3>Hot dogs especiales</h3>
+                <p>
+                  Tres hot dogs especiales con jitomate, cebolla, chile, mostaza y
+                  catsup.
+                </p>
+              </div>
+              <div class="menu-item__actions">
+                <span class="price">$90</span>
+                <button class="add-btn" type="button">Agregar</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="menu-section">
+            <h2>Boneless</h2>
+            <div class="menu-item" data-name="Boneless con papas" data-price="120" data-allow-sauce="true">
+              <div>
+                <h3>Boneless con papas</h3>
+                <p>
+                  5 piezas de jalapeno o pimienta-limon con papas (110 gramos) y
+                  un aderezo a elegir. Con zanahoria, lechuga y pepino.
+                </p>
+              </div>
+              <div class="menu-item__actions">
+                <select class="sauce-select" aria-label="Aderezo">
+                  <option value="">Aderezo</option>
+                  <option>BBQ</option>
+                  <option>BBQ-Chipotle</option>
+                  <option>Mango-Habanero</option>
+                  <option>Piquin-Limon</option>
+                  <option>Tamarindo-Chipotle</option>
+                  <option>Valentina</option>
+                  <option>Bufalo</option>
+                  <option>Maggi</option>
+                  <option>Ranch</option>
+                </select>
+                <span class="price">$120</span>
+                <button class="add-btn" type="button">Agregar</button>
+              </div>
+            </div>
+            <p class="section-note">Aderezo extra +$10</p>
+          </article>
+
+          <article class="menu-section">
+            <h2>Paquetes</h2>
+            <p class="section-note">Por +$10 cambia a papas gajo</p>
+            <div class="menu-item" data-name="Paquete Guste" data-price="110">
+              <div>
+                <h3>Paquete Guste</h3>
+                <p>1 hamburguesa clasica + 1 papas + 1 refresco.</p>
+              </div>
+              <div class="menu-item__actions">
+                <span class="price">$110</span>
+                <button class="add-btn" type="button">Agregar</button>
+              </div>
+            </div>
+            <div class="menu-item" data-name="Pa' que te revientes" data-price="200" data-allow-wedges="true">
+              <div>
+                <h3>Pa' que te revientes</h3>
+                <p>Hawaiana Supreme con papas a la francesa y refresco.</p>
+              </div>
+              <div class="menu-item__actions">
+                <label class="addon">
+                  <input type="checkbox" class="wedges-option" />
+                  <span>Papas gajo +$10</span>
+                </label>
+                <span class="price">$200</span>
+                <button class="add-btn" type="button">Agregar</button>
+              </div>
+            </div>
+            <div class="menu-item" data-name="Pa' que te llenes" data-price="60" data-allow-wedges="true">
+              <div>
+                <h3>Pa' que te llenes</h3>
+                <p>Hot dog con papas a la francesa y refresco.</p>
+              </div>
+              <div class="menu-item__actions">
+                <label class="addon">
+                  <input type="checkbox" class="wedges-option" />
+                  <span>Papas gajo +$10</span>
+                </label>
+                <span class="price">$60</span>
+                <button class="add-btn" type="button">Agregar</button>
+              </div>
+            </div>
+            <div class="menu-item" data-name="Pa' que te consientas" data-price="50" data-allow-wedges="true">
+              <div>
+                <h3>Pa' que te consientas</h3>
+                <p>Hot dog especial y papas a la francesa.</p>
+              </div>
+              <div class="menu-item__actions">
+                <label class="addon">
+                  <input type="checkbox" class="wedges-option" />
+                  <span>Papas gajo +$10</span>
+                </label>
+                <span class="price">$50</span>
+                <button class="add-btn" type="button">Agregar</button>
+              </div>
+            </div>
+            <div class="menu-item" data-name="Pa' que te enchiles" data-price="170" data-allow-sauce="true" data-allow-wedges="true">
+              <div>
+                <h3>Pa' que te enchiles</h3>
+                <p>
+                  5 piezas de alitas adobadas con un aderezo a elegir, papas a la
+                  francesa y refresco.
+                </p>
+              </div>
+              <div class="menu-item__actions">
+                <select class="sauce-select" aria-label="Aderezo">
+                  <option value="">Aderezo</option>
+                  <option>BBQ</option>
+                  <option>BBQ-Chipotle</option>
+                  <option>Mango-Habanero</option>
+                  <option>Piquin-Limon</option>
+                  <option>Tamarindo-Chipotle</option>
+                  <option>Valentina</option>
+                  <option>Bufalo</option>
+                  <option>Maggi</option>
+                  <option>Ranch</option>
+                </select>
+                <label class="addon">
+                  <input type="checkbox" class="wedges-option" />
+                  <span>Papas gajo +$10</span>
+                </label>
+                <span class="price">$170</span>
+                <button class="add-btn" type="button">Agregar</button>
+              </div>
+            </div>
+            <div class="menu-item" data-name="Pa' que te atasques" data-price="150" data-allow-sauce="true" data-allow-wedges="true">
+              <div>
+                <h3>Pa' que te atasques</h3>
+                <p>
+                  5 piezas de alitas naturales con un aderezo a elegir, papas a la
+                  francesa y refresco.
+                </p>
+              </div>
+              <div class="menu-item__actions">
+                <select class="sauce-select" aria-label="Aderezo">
+                  <option value="">Aderezo</option>
+                  <option>BBQ</option>
+                  <option>BBQ-Chipotle</option>
+                  <option>Mango-Habanero</option>
+                  <option>Piquin-Limon</option>
+                  <option>Tamarindo-Chipotle</option>
+                  <option>Valentina</option>
+                  <option>Bufalo</option>
+                  <option>Maggi</option>
+                  <option>Ranch</option>
+                </select>
+                <label class="addon">
+                  <input type="checkbox" class="wedges-option" />
+                  <span>Papas gajo +$10</span>
+                </label>
+                <span class="price">$150</span>
+                <button class="add-btn" type="button">Agregar</button>
+              </div>
+            </div>
+            <div class="menu-item" data-name="Pa' que te antojes" data-price="170" data-allow-wedges="true">
+              <div>
+                <h3>Pa' que te antojes</h3>
+                <p>Clasica Supreme con papas a la francesa y refresco.</p>
+              </div>
+              <div class="menu-item__actions">
+                <label class="addon">
+                  <input type="checkbox" class="wedges-option" />
+                  <span>Papas gajo +$10</span>
+                </label>
+                <span class="price">$170</span>
+                <button class="add-btn" type="button">Agregar</button>
+              </div>
+            </div>
+          </article>
+        </section>
+
+        <aside class="cart" id="cart">
+          <div class="cart__header">
+            <h2>Carrito</h2>
+            <div class="cart__header-actions">
+              <button class="close-btn" type="button" id="closeCart">Cerrar</button>
+              <button class="clear-btn" type="button" id="clearCart">Vaciar</button>
+            </div>
+          </div>
+          <div class="cart__items" id="cartItems">
+            <p class="cart__empty">Aun no agregas productos.</p>
+          </div>
+          <div class="cart__summary">
+            <div class="summary-row">
+              <span>Total</span>
+              <span id="cartTotal">$0</span>
+            </div>
+            <div class="cart__fields">
+              <label>
+                Nombre (opcional)
+                <input type="text" id="customerName" placeholder="Tu nombre" />
+              </label>
+              <label>
+                Direccion (opcional)
+                <textarea id="customerAddress" rows="2" placeholder="Calle, colonia, referencias"></textarea>
+              </label>
+              <label>
+                Notas del pedido (opcional)
+                <textarea id="orderNotes" rows="3" placeholder="Sin cebolla, punto de carne, etc."></textarea>
+              </label>
+            </div>
+            <button class="whatsapp-btn" type="button" id="sendWhatsApp">
+              Enviar pedido por WhatsApp
+            </button>
+            <p class="helper">Se abrira WhatsApp con el texto del pedido.</p>
+          </div>
+        </aside>
+        </main>
+      </div>
+
+      <section class="tab-content reviews" id="reviewsTab" role="tabpanel" aria-live="polite">
+        <div class="reviews__header">
+          <h2>Resenas</h2>
+          <p>Opiniones reales de clientes que ordenaron a domicilio.</p>
+        </div>
+        <div class="reviews-grid" id="reviewsGrid">
+          <p class="helper" id="reviewsLoading">Cargando reseñas...</p>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <p>Lustars Flavor of Queens. Gracias por tu preferencia.</p>
+      </footer>
+    </div>
+
+    <button class="cart-toggle" type="button" id="cartToggle">Ver carrito</button>
+    <div class="cart-backdrop" id="cartBackdrop"></div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
